@@ -1,0 +1,5 @@
+{
+  "name": "MediGuard AI",
+  "description": "Smart medication reminder system with adherence tracking, caregiver alerts, and an AI health assistant.",
+  "requestFramePermissions": ["notifications"]
+}
